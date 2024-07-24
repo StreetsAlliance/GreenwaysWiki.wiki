@@ -14,7 +14,7 @@ Brie, Susan, Clara
     b.  Get stronger media coverage for our movement
 
 2.  Video clip of [[Jasmine speaking to Kiro 7 on Rainier
-    Ave]{.underline}](https://www.kiro7.com/news/local/cyclist-dies-on-rainier-avenue-as-neighborhood-keeps-waiting-for-safer-street/925614074)
+    Ave]](https://www.kiro7.com/news/local/cyclist-dies-on-rainier-avenue-as-neighborhood-keeps-waiting-for-safer-street/925614074)
 
 3.  You receive a phone call from the Seattle Times, what do you do?
 
@@ -89,7 +89,7 @@ Brie, Susan, Clara
             they run the piece
 
     f.  [[Roleplaying Handout: PARK(ing)
-        Day]{.underline}](https://docs.google.com/document/d/1cMKxCGOKopmbNfJrjUIVhxnhQew7EJ3x-Cq3CBQs1Rw/edit?usp=sharing)
+        Day]](https://docs.google.com/document/d/1cMKxCGOKopmbNfJrjUIVhxnhQew7EJ3x-Cq3CBQs1Rw/edit?usp=sharing)
 
 6.  Tips and Techniques: After
 
@@ -102,7 +102,7 @@ Brie, Susan, Clara
     d.  Share link/info with SNG and others
 
     e.  SNG has [["In the News"
-        page]{.underline}](http://seattlegreenways.org/press-coverage/)
+        page]](http://seattlegreenways.org/press-coverage/)
 
 7.  Intentional preparation
 
@@ -124,4 +124,4 @@ Brie, Susan, Clara
                 tabling events
 
         ii. [[Creating a Comms Plan
-            Handout]{.underline}](https://drive.google.com/file/d/0BwqZstj1VpNyVmZSdnEzQWE2SVpEaEJqT2t3c2FLWlcwMFRZ/view?usp=sharing)
+            Handout]](https://drive.google.com/file/d/0BwqZstj1VpNyVmZSdnEzQWE2SVpEaEJqT2t3c2FLWlcwMFRZ/view?usp=sharing)

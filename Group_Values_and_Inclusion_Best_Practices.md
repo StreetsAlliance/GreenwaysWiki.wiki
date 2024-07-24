@@ -42,11 +42,11 @@
     desired.
 
     -   Sample Operating Docs: [[Duwamish Valley Safe
-        Streets]{.underline}](https://docs.google.com/document/d/11ZKPlkLAiioC-q83cpS5J9k45xZ0h3MfNaN939OeFF0/edit),
+        Streets]](https://docs.google.com/document/d/11ZKPlkLAiioC-q83cpS5J9k45xZ0h3MfNaN939OeFF0/edit),
         [[Greenwood-Phinney
-        Greenways]{.underline}](https://docs.google.com/document/d/1zMGF1RGD6FM3Mvh91LDZPISsrMr2onc90gC6VVbDwek/edit),
+        Greenways]](https://docs.google.com/document/d/1zMGF1RGD6FM3Mvh91LDZPISsrMr2onc90gC6VVbDwek/edit),
         [[Rainier Valley Greenways-Safe
-        Streets]{.underline}](https://docs.google.com/document/d/1B_IzOGINSlqCYbfg6H3WJzlFzB0LAGMW_u3yMolQCBU/edit)
+        Streets]](https://docs.google.com/document/d/1B_IzOGINSlqCYbfg6H3WJzlFzB0LAGMW_u3yMolQCBU/edit)
 
 ###  
 
@@ -213,5 +213,5 @@
 
 -   If you want assistance, guidance, or even just a pep talk, feel free
     to reach out to me (Clara)
-    [[Clara@SeattleGreenways.org]{.underline}](mailto:Clara@SeattleGreenways.org)
+    [[Clara@SeattleGreenways.org]](mailto:Clara@SeattleGreenways.org)
     or 206-681-5526.

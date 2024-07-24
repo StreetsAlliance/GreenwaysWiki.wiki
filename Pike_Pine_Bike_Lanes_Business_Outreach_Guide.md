@@ -11,13 +11,13 @@ How to do outreach / events with covid protections
 
 **Goals**
 
-1.  [Identify]{.underline} people who are supportive or who have
+1.  [Identify] people who are supportive or who have
     questions and concerns.
 
-2.  [Gather]{.underline} the contact information of owner/manager at the
+2.  [Gather] the contact information of owner/manager at the
     business.
 
-3.  [Be]{.underline} a good listener and write down their main thoughts,
+3.  [Be] a good listener and write down their main thoughts,
     questions, or concerns.
 
 **How to**
@@ -31,10 +31,10 @@ How to do outreach / events with covid protections
 
 3.  *Could I talk with the manager or business owner about this?*
 
-    a.  [If no]{.underline}*: Do you have a few minutes to chat with
+    a.  [If no]*: Do you have a few minutes to chat with
         me?"*
 
-    b.  [If yes]{.underline}*: Great. Explain to the manager: "Hello my
+    b.  [If yes]*: Great. Explain to the manager: "Hello my
         name is \_\_\_. I live in the neighborhood and I'm volunteering
         with a community group to talk with business owners about their
         safety concerns for people who walk, bike, and drive on
@@ -45,7 +45,7 @@ How to do outreach / events with covid protections
     a.  What have you heard from customers about walking or biking to
         your business or on the street?
 
-    b.  What have [you]{.underline} observed that is concerning from a
+    b.  What have [you] observed that is concerning from a
         safety standpoint?
 
     c.  Do you or your co-workers walk or bike to work?

@@ -60,7 +60,7 @@ keep us safer, save us money, and reduce climate pollution.
             images
 
         -   [[#AccessThat
-            Guides]{.underline}](https://rootedinrights.org/accessthat/)
+            Guides]](https://rootedinrights.org/accessthat/)
             from Rooted in Rights.
 
 -   Share credit: Explicitly thank and tag others who contributed to an

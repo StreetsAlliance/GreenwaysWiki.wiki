@@ -48,7 +48,7 @@ half hour of casual questions and conversation.
 
         ii. We advocate to make every neighborhood in Seattle a great
             place to walk, roll, bike, and live. 2024 Priorities:
-            [[https://seattlegreenways.org/our-priorities/2024-priorities/]{.underline}](https://seattlegreenways.org/our-priorities/2024-priorities/)
+            [[https://seattlegreenways.org/our-priorities/2024-priorities/]](https://seattlegreenways.org/our-priorities/2024-priorities/)
 
         iii. Hyperlocal transportation projects, and also citywide
              policy and planning, budgeting, policing, housing, land use
@@ -152,17 +152,17 @@ half hour of casual questions and conversation.
 
         ii. Do you walk around this area a lot? What do you notice?
 
-        iii. What have [you]{.underline} observed that is concerning
+        iii. What have [you] observed that is concerning
              from a safety standpoint?
 
         iv. What are your ideas for improving the street?
 
 6.  Outreach tips:
 
-    a.  [Try to see the project from their perspective]{.underline}. Let
+    a.  [Try to see the project from their perspective]. Let
         their priorities and interests guide the conversation.
 
-    b.  [Use accessible language]{.underline}. Avoid acronyms and
+    b.  [Use accessible language]. Avoid acronyms and
         jargon, and avoid overwhelming with weedy or technical details.
         Communicate as clearly and succinctly as possible:
 
@@ -172,12 +172,12 @@ half hour of casual questions and conversation.
 
         iii. What are you looking for from them?
 
-    c.  [Be respectful and reliable]{.underline}. Be respectful of their
+    c.  [Be respectful and reliable]. Be respectful of their
         time, their knowledge, their opinions. If you say you will do
         something, do it. If you don't know if you can do something,
         don't make false promises.
 
-    d.  [Build a two-way relationship]{.underline}. If you're asking
+    d.  [Build a two-way relationship]. If you're asking
         them to support something you're doing, what are you doing to
         support them? The relationship shouldn't be transactional, but
         needs to be mutually supportive and beneficial.
@@ -252,7 +252,7 @@ half hour of casual questions and conversation.
             back later.
 
         ii. Be a good listener and [write down what they
-            share.]{.underline} If with a partner, have one person
+            share.] If with a partner, have one person
             engage in conversation and the other take notes.
 
         iii. Talk about walking and biking - not just biking.
@@ -269,7 +269,7 @@ half hour of casual questions and conversation.
 
     g.  Ask a question:
 
-        i.  What have [you]{.underline} observed that is concerning from
+        i.  What have [you] observed that is concerning from
             a safety standpoint?
 
         ii. Do you or your co-workers walk or bike to work?
@@ -335,21 +335,21 @@ half hour of casual questions and conversation.
             trainings
 
         iii. Look at our website or contact me at
-             [[Clara@SeattleGreenways.org]{.underline}](mailto:Clara@SeattleGreenways.org)
+             [[Clara@SeattleGreenways.org]](mailto:Clara@SeattleGreenways.org)
              if you're interested in learning more about either of
              those.
 
 [[Business Outreach Notes and
-Guidance]{.underline}](https://docs.google.com/document/d/19Ju7_y9afteLc-qbLh30-tgccFsbqNdcTRFNKt0ocn8/edit?usp=drive_link)
+Guidance]](https://docs.google.com/document/d/19Ju7_y9afteLc-qbLh30-tgccFsbqNdcTRFNKt0ocn8/edit?usp=drive_link)
 
 [[Pike/Pine Bike Lanes Business Outreach
-Guide]{.underline}](https://docs.google.com/document/d/1YWPnPyvyAsCHOE9Vxz-KgQ_EeXEZU15Pe9VoFaT1-hc/edit?usp=drive_link)
+Guide]](https://docs.google.com/document/d/1YWPnPyvyAsCHOE9Vxz-KgQ_EeXEZU15Pe9VoFaT1-hc/edit?usp=drive_link)
 
 [[SNG's Guide to External Relationship
-Building]{.underline}](https://docs.google.com/document/d/1w5ggUuEDRVykUDKv3WrrwCtt5YGFn48-gMXNX5Apw9g/edit?usp=drive_link)
+Building]](https://docs.google.com/document/d/1w5ggUuEDRVykUDKv3WrrwCtt5YGFn48-gMXNX5Apw9g/edit?usp=drive_link)
 
 [[Advocacy 101:
-Notes]{.underline}](https://docs.google.com/document/d/1dUUmNXySzz2O-AloBXZZ2EQlG1Hq-ftb2W7QUforzrw/edit#heading=h.5iwg4b39ilff)
+Notes]](https://docs.google.com/document/d/1dUUmNXySzz2O-AloBXZZ2EQlG1Hq-ftb2W7QUforzrw/edit#heading=h.5iwg4b39ilff)
 
 [[Volunteer Training
-Outline.docx]{.underline}](https://docs.google.com/document/d/1yh7ZRoWaQNkxdjxd7QrCL89TV1mQXeSj/edit#heading=h.4f43v9cxmvv4)ARC
+Outline.docx]](https://docs.google.com/document/d/1yh7ZRoWaQNkxdjxd7QrCL89TV1mQXeSj/edit#heading=h.4f43v9cxmvv4)ARC

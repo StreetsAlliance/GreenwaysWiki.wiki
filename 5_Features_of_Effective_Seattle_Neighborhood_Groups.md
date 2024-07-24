@@ -1,5 +1,5 @@
 **[Clara's 5 Features of Effective Seattle Neighborhood Greenways
-Groups]{.underline}**
+Groups]**
 
 1.  **Focus on People First (not projects)**
 
@@ -55,7 +55,7 @@ Groups]{.underline}**
 
     -   At least one publicly available contact. This can be an info@
         address if needed (contact
-        [[Clara@SeattleGreenways.org]{.underline}](mailto:Clara@SeattleGreenways.org)
+        [[Clara@SeattleGreenways.org]](mailto:Clara@SeattleGreenways.org)
         to set one up)
 
 4.  **Balanced Project Pyramid**

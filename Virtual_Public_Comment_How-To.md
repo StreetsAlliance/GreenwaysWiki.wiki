@@ -3,11 +3,10 @@
 Seattle City Council and Committees:
 
 -   [[Sign Up to give a verbal public
-    comment]{.underline}](http://www.seattle.gov/council/committees/public-comment).
+    comment]](http://www.seattle.gov/council/committees/public-comment).
     Sign-up opens 2 hours prior to the meeting.
 
--   [[Watch the meeting
-    live]{.underline}](http://www.seattle.gov/council/watch-council-live)
+-   [[Watch the meeting live]](http://www.seattle.gov/council/watch-council-live)
     via the Seattle Channel (no opportunity to give public comment)
 
 ## Public Comment Formula
@@ -41,7 +40,7 @@ also a lot easier and more accessible, and you can read a planned-out
 comment, which makes it less stressful.
 
 1.  Visit the [[City's
-    website]{.underline}](http://www.seattle.gov/council/committees/public-comment)
+    website]](http://www.seattle.gov/council/committees/public-comment)
     to sign in to give public comment. The form opens 2 hours before the
     meeting starts.
 

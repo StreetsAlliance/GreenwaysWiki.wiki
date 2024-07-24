@@ -138,4 +138,4 @@ Thursday, November 29, 2018, 5:30 - 7:00 pm
             work or learning new skills, etc.
 
 6.  [[Inclusion Activity: What would you
-    do?]{.underline}](https://drive.google.com/open?id=1AmmMbr46Fu3Q9gtD4udkO9dq-yTff28QGItfmZ46_zM)
+    do?]](https://drive.google.com/open?id=1AmmMbr46Fu3Q9gtD4udkO9dq-yTff28QGItfmZ46_zM)

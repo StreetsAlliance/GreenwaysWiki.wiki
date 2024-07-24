@@ -9,7 +9,7 @@
     experiences. **Collectively name and describe the problem**.
 
 2.  **Check out your neighborhood and [[city
-    plans]{.underline}](https://www.seattle.gov/transportation/projects-and-programs/programs/transportation-planning).**
+    plans]](https://www.seattle.gov/transportation/projects-and-programs/programs/transportation-planning).**
     Are there projects the Seattle Dept. of Transportation (SDOT) is
     already planning that might impact your neighborhood? Does the
     street you\'re looking at have any particular designations already?
@@ -37,11 +37,11 @@
     people and tell a story about why this is important, and to who.
 
 6.  **Continue pressure and build momentum**. You may need to [[apply
-    for]{.underline}](https://seattle.gov/neighborhoods/programs-and-services/neighborhood-matching-fund),
+    for]](https://seattle.gov/neighborhoods/programs-and-services/neighborhood-matching-fund),
     advocate for, or raise funding. If things are moving slowly,
     consider a temporary or pilot implementation that you can do as a
     community (see: [[Tactical
-    Urbanism]{.underline}](https://docs.google.com/document/d/1veWCwfgyRsaNnVNa38UkGJUuhSJCwLpvYH7JxTdMLIc/edit)).
+    Urbanism]](https://docs.google.com/document/d/1veWCwfgyRsaNnVNa38UkGJUuhSJCwLpvYH7JxTdMLIc/edit)).
 
 7.  **Celebrate your success!** Take the time to thank the city
     employees, elected officials, and community members, even for minor

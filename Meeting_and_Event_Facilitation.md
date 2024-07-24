@@ -36,10 +36,10 @@ science, or sport - are made through study and practice. If you want to
 improve your facilitation skills and lead better meetings, try these 10
 facilitation techniques.
 
-#### **1. Begin your meetings with a** [**[quick check-in]{.underline}**](http://blog.meeteor.com/blog/check-in/)
+#### **1. Begin your meetings with a** [**[quick check-in]**](http://blog.meeteor.com/blog/check-in/)
 
 According to [[Kristin
-Cobble]{.underline}](http://time.com/56823/how-to-start-a-meeting/),
+Cobble]](http://time.com/56823/how-to-start-a-meeting/),
 leader of the San Francisco based consulting firm Groupaya,
 
 "Check-ins encourage everyone in the room to focus on the meeting and
@@ -52,7 +52,7 @@ During your check-in, ask questions like:
 -   What is one thing you hope to accomplish in this meeting today?
 
 -   What [[one
-    word]{.underline}](http://www.funretrospectives.com/one-word/) best
+    word]](http://www.funretrospectives.com/one-word/) best
     describes your mood at this moment?
 
 Check-ins only require a few minutes and yield valuable rewards. They
@@ -63,7 +63,7 @@ conversation.
 #### **2. Review desired outcomes and agenda items**
 
 Ideally, you will have sent out the [[meeting
-agenda]{.underline}](http://blog.meeteor.com/blog/meeting-agenda/) in
+agenda]](http://blog.meeteor.com/blog/meeting-agenda/) in
 advance so everyone knows the purpose of the meeting. If you haven't, or
 if it's an impromptu meeting, quickly work with participants to define
 what success will look like by the meeting's end. A brief review of the
@@ -74,9 +74,9 @@ accomplishing the meeting goal.
 
 It's OK, even advisable, for a facilitator to ask others to take on
 [[different
-roles]{.underline}](http://cfe.unc.edu/managing-meetings/facilitator-recorder-and-timekeeper-roles/)
+roles]](http://cfe.unc.edu/managing-meetings/facilitator-recorder-and-timekeeper-roles/)
 like
-[[note-taker]{.underline}](http://blog.meeteor.com/blog/effective-meeting-note-taking/)
+[[note-taker]](http://blog.meeteor.com/blog/effective-meeting-note-taking/)
 and time-keeper. Providing meeting participants with opportunities to
 help creates a communal responsibility to make the meeting a success.
 Remember to rotate the roles each meeting so that everyone can
@@ -85,7 +85,7 @@ participate in different ways over time.
 #### **4. Practice active listening**
 
 According to facilitation expert [[Terrence
-Metz]{.underline}](https://mgrush.com/blog/2012/04/12/how-to-actively-listen/),
+Metz]](https://mgrush.com/blog/2012/04/12/how-to-actively-listen/),
 active listening includes four steps: contact, absorb, feedback, and
 confirm. Here are some suggestions for putting these steps into action:
 
@@ -103,7 +103,7 @@ confirm. Here are some suggestions for putting these steps into action:
     their points accurately.
 
 **5.** [**[Take
-stack]{.underline}**](http://cultivate.coop/wiki/Taking_Stack_(Meeting_Facilitation_Technique))
+stack]**](http://cultivate.coop/wiki/Taking_Stack_(Meeting_Facilitation_Technique))
 
 When multiple participants want to speak at the same time, manage the
 process by jotting down the names of people who have something to say
@@ -120,7 +120,7 @@ ones to pursue. Alternatively, you can provide suggestions for narrowing
 the conversation or organizing themes so that the meeting stays on track
 to achieve the desired goals. You can also ask the note-taker to record
 remaining topics in the
-[[backburner]{.underline}](http://blog.meeteor.com/blog/meeting-backburner-parking-lot/)
+[[backburner]](http://blog.meeteor.com/blog/meeting-backburner-parking-lot/)
 for the team to revisit at a different time.
 
 #### **7. Pause and allow for reflection**
@@ -135,11 +135,11 @@ free of the influence of others' opinions.
 The facilitator should always be aware that some group members may be
 less vocal than others, and their voices are still important. The
 facilitator should create a [[safe
-space]{.underline}](http://blog.meeteor.com/blog/open-communication-in-meetings/)
+space]](http://blog.meeteor.com/blog/open-communication-in-meetings/)
 for them to engage. Ask open-ended questions to draw people out, like,
 "What do you think?" "What would you do?" and "What other ideas are you
 considering?" Establishing [[meeting
-norms]{.underline}](http://blog.meeteor.com/blog/meeting-ground-rules/)
+norms]](http://blog.meeteor.com/blog/meeting-ground-rules/)
 also helps.
 
 Consider dividing participants into small groups for discussion to
@@ -150,19 +150,19 @@ back to the full group and ask for conversation highlights.
 
 When the energy in the room is low, or when people become restless, take
 short breaks. Longer meetings require even more [[break
-time]{.underline}](https://www.retreatcentral.com/event-planning-tips-part-1/).
+time]](https://www.retreatcentral.com/event-planning-tips-part-1/).
 A mental break is especially helpful for introverts who need to recharge
 from a lot of talking. In addition, consider leading a quick stretching
 activity to help people feel physically and mentally refreshed.
 
-#### **10. Provide [[closure]{.underline}](http://blog.meeteor.com/blog/check-out/)**
+#### **10. Provide [[closure]](http://blog.meeteor.com/blog/check-out/)**
 
 At the end of the meeting, be sure that all decisions, tasks, and next
 steps are documented in detail so everyone knows how to [[follow
-through]{.underline}](http://blog.meeteor.com/blog/meeting-follow-through/).
+through]](http://blog.meeteor.com/blog/meeting-follow-through/).
 Restating the key outcomes verbally helps the group feel a sense of
 accomplishment. Asking participants to verbally
-[[check-out]{.underline}](http://blog.meeteor.com/blog/check-out/) gives
+[[check-out]](http://blog.meeteor.com/blog/check-out/) gives
 people a space to express final questions or concerns and creates
 meeting closure.
 

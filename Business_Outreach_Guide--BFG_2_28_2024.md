@@ -3,7 +3,7 @@
 2/28/2024
 
 Questions? Contact Clara Cantor --
-[[Clara@SeattleGreenways.org]{.underline}](mailto:Clara@SeattleGreenways.org)
+[[Clara@SeattleGreenways.org]](mailto:Clara@SeattleGreenways.org)
 
 Adapted from Central Seattle Greenways
 
@@ -84,10 +84,10 @@ relationship.
 
 3.  *Could I talk with the manager or business owner about this?*
 
-    a.  [If no]{.underline}*: Do you have a few minutes to chat with
+    a.  [If no]*: Do you have a few minutes to chat with
         me?"*
 
-    b.  [If yes]{.underline}*: Great. Repeat intro to the manager:
+    b.  [If yes]*: Great. Repeat intro to the manager:
         "Hello my name is \_\_\_. . ."*
 
 4.  Ask questions, and be a good listener

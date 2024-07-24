@@ -18,7 +18,7 @@ good that we had a community workshop planned and could invite them to
 it.]{.mark}
 
 [Document that summarizes the [[questions we asked in both 2017 and
-2018]{.underline}](https://docs.google.com/document/d/1Gqlj27nH29AGFwZiIyGtK-708WbDoNVY/edit?usp=share_link&ouid=102339973429370761017&rtpof=true&sd=true).]{.mark}
+2018]](https://docs.google.com/document/d/1Gqlj27nH29AGFwZiIyGtK-708WbDoNVY/edit?usp=share_link&ouid=102339973429370761017&rtpof=true&sd=true).]
 
 [Both times, we gathered people together and all went out in pairs or
 groups of three to talk with businesses on the same day.]{.mark}
@@ -28,7 +28,7 @@ all businesses, with the questions we were asking and space for the
 answers and other notes, so that each group knew who they were meant to
 visit and had a handy way to keep the information straight. ([[sample
 attached
-here]{.underline}](https://drive.google.com/file/d/1QSPuTSAIrkJEm3Fy6Qc1Zzm0Gf7_5gNm/view?usp=share_link)).
+here]](https://drive.google.com/file/d/1QSPuTSAIrkJEm3Fy6Qc1Zzm0Gf7_5gNm/view?usp=share_link)).
 We gave each group a set of pages on a clipboard with a couple of
 pens.]{.mark}
 
@@ -131,13 +131,13 @@ to say.]{.mark}
 
 **Goals**
 
-1.  [Identify]{.underline} people who are supportive or who have
+1.  [Identify] people who are supportive or who have
     questions and concerns.
 
-2.  [Gather]{.underline} the contact information of owner/manager at the
+2.  [Gather] the contact information of owner/manager at the
     business.
 
-3.  [Be]{.underline} a good listener and write down their main thoughts,
+3.  [Be] a good listener and write down their main thoughts,
     questions, or concerns.
 
 **How to**
@@ -151,10 +151,10 @@ to say.]{.mark}
 
 3.  *Could I talk with the manager or business owner about this?*
 
-    a.  [If no]{.underline}*: Do you have a few minutes to chat with
+    a.  [If no]*: Do you have a few minutes to chat with
         me?"*
 
-    b.  [If yes]{.underline}*: Great. Explain to the manager: "Hello my
+    b.  [If yes]*: Great. Explain to the manager: "Hello my
         name is \_\_\_. I live in the neighborhood and I'm volunteering
         with a community group to talk with business owners about their
         safety concerns for people who walk, bike, and drive on
@@ -165,7 +165,7 @@ to say.]{.mark}
     a.  What have you heard from customers about walking or biking to
         your business or on the street?
 
-    b.  What have [you]{.underline} observed that is concerning from a
+    b.  What have [you] observed that is concerning from a
         safety standpoint?
 
     c.  Do you or your co-workers walk or bike to work?
@@ -328,7 +328,7 @@ Street and nearby cross streets pedestrian-only on Saturday evenings
 this summer. Official announcements will be coming out this week from
 the City. Key to the success of this project is community involvement in
 programming, collecting surveys and mapping street activity.
-[[https://www.seattle.gov/transportation/pikeped.htm]{.underline}](https://www.seattle.gov/transportation/pikeped.htm)
+[[https://www.seattle.gov/transportation/pikeped.htm]](https://www.seattle.gov/transportation/pikeped.htm)
 
 **Central Ridge Greenway**
 
@@ -337,7 +337,7 @@ the ridge of the hill from Judkins Park to Volunteer Park. Community
 input on the best route and design considerations for that route will
 help make it effective and safe for people walking and biking.
 Information about the City's progress is at
-[[http://www.seattle.gov/transportation/ridgegreenway.htm]{.underline}](http://www.seattle.gov/transportation/ridgegreenway.htm).
+[[http://www.seattle.gov/transportation/ridgegreenway.htm]](http://www.seattle.gov/transportation/ridgegreenway.htm).
 
 **Madison Bus Rapid Transit (BRT) complementary bike lanes**
 
@@ -349,7 +349,7 @@ pursuing funding for those bike routes, and they've removed Union
 protected bike lanes from the map. Several community groups are working
 to ensure safe bike routes are designed and funded in the Madison
 corridor as part of this project.
-[[http://www.seattle.gov/transportation/MadisonBRT.htm]{.underline}](http://www.seattle.gov/transportation/MadisonBRT.htm)
+[[http://www.seattle.gov/transportation/MadisonBRT.htm]](http://www.seattle.gov/transportation/MadisonBRT.htm)
 
 **Melrose Promenade**
 
@@ -358,7 +358,7 @@ safe, comfortable, and pleasant place for people walking, biking, and
 being. The Melrose Promenade group has worked for years to secure
 funding and the engagement of businesses and residents along the
 corridor, and that funding is beginning to come together. Learn more at
-[[www.melrosepromenade.com]{.underline}](http://www.melrosepromenade.com).
+[[www.melrosepromenade.com]](http://www.melrosepromenade.com).
 
 **Community Package**
 
@@ -378,4 +378,4 @@ Projects in the Community Package include Pike/Pine protected bike
 lanes, pedestrian improvements on the I-5 overpasses, an I-5 lid
 feasibility study, funding for affordable housing, and more. Learn about
 it and support it at
-[[www.communitypackage.org]{.underline}](http://www.communitypackage.org).
+[[www.communitypackage.org]](http://www.communitypackage.org).

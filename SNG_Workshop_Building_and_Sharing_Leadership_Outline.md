@@ -23,10 +23,10 @@ Virtual Event 4/21/2021
     d.  Workshop agenda
 
         i.  [[Volunteer Engagement
-            Pyramid]{.underline}](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
+            Pyramid]](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
 
         ii. [[Building a Successful Volunteer Leadership
-            System]{.underline}](https://docs.google.com/document/d/1bZVZM2a-g7Ri3CGPjhIdIokoBBKQsaRy9unM00OtJi0/edit?usp=sharing)
+            System]](https://docs.google.com/document/d/1bZVZM2a-g7Ri3CGPjhIdIokoBBKQsaRy9unM00OtJi0/edit?usp=sharing)
             \-- building a culture that encourages and builds leaders
             including:
 
@@ -49,14 +49,14 @@ Virtual Event 4/21/2021
     plays out in the day-to-day, month-to-month activities.
 
 3.  [**[Volunteer Engagement
-    Pyramid]{.underline}**](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
+    Pyramid]**](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
 
 4.  **Community** --- People come to SNG because of a project, but stay
     for the community \-- because it's a group of people whom they like
     spending time with
 
     a.  [What are the defining characteristics of your group or
-        community?]{.underline} (shared values, interests, geography,
+        community?] (shared values, interests, geography,
         etc)
 
         i.  Even if you haven't thought of it explicitly, part of
@@ -64,10 +64,10 @@ Virtual Event 4/21/2021
             sense of the answers to these questions
 
         ii. [What are we doing to reinforce or expand that
-            definition?]{.underline}
+            definition?]
 
     b.  [What do group members like about participating in your
-        group?]{.underline} How and why is your group fun? (Will be
+        group?] How and why is your group fun? (Will be
         different for different people)
 
         i.  Understanding why people come back for more will help when
@@ -76,7 +76,7 @@ Virtual Event 4/21/2021
 5.  **Leader Recruitment** --- You have this community of people, how do
     you invite people to take on leadership tasks and roles?
 
-    a.  [What are some leadership roles in your group?]{.underline}
+    a.  [What are some leadership roles in your group?]
 
     b.  Clearly define roles and expectations
 
@@ -84,11 +84,11 @@ Virtual Event 4/21/2021
             as small as "Is there someone willing to do a first draft of
             that letter?"
 
-        ii. [Ask someone about a role:]{.underline} What are the tasks
+        ii. [Ask someone about a role:] What are the tasks
             required? Is this role ongoing or time-bound?
 
     c.  [Why is this job important? How will it benefit the individual
-        or the group?]{.underline}
+        or the group?]
 
     d.  Placement --- Matching the person with the job
 
@@ -125,17 +125,17 @@ Virtual Event 4/21/2021
 7.  **Communication & Feedback** --- Good communication and feedback is
     the key to successful teamwork
 
-    a.  [How does your group communicate?]{.underline}
+    a.  [How does your group communicate?]
 
         i.  [How do those methods of communication encourage
-            participation and trust?]{.underline}
+            participation and trust?]
 
         ii. [How do those methods of communication discourage
-            participation and trust?]{.underline}
+            participation and trust?]
 
     b.  Continually voicing feedback, good and bad, creates a culture of
         learning from each other and continual growth as a group.
-        [Always]{.underline} take the time to circle together after a
+        [Always] take the time to circle together after a
         big project, event, or milestone to have a quick debrief about
         what went well, what didn't, and what changes could be made.
 
@@ -143,7 +143,7 @@ Virtual Event 4/21/2021
             improve
 
         ii. [How does your group generally give feedback? Is it a
-            regular part of the group culture?]{.underline}
+            regular part of the group culture?]
 
     c.  **Recognition** should be a part of each meeting and event.
         Acknowledge people's ideas and labor and celebrate successes to
@@ -154,7 +154,7 @@ Virtual Event 4/21/2021
             doing a lot of different things to accomplish our goals.
 
         ii. [How or where does your group recognize
-            contributions?]{.underline}
+            contributions?]
 
         iii. If things are not going so well, commiserating can be
              therapeutic and reassuring. Sharing the situation with
@@ -183,14 +183,14 @@ Virtual Event 4/21/2021
         coming into the SNG community.
 
     c.  [What are some of the aspects of our work that you'd like to
-        learn more about, are curious to lean into more?]{.underline}
+        learn more about, are curious to lean into more?]
 
     d.  Talk to regular volunteers to find out their interests, areas of
         curiosity, goals, and personal ambitions.
 
 9.  **Shared Leadership** ---
 
-    a.  [What does shared leadership mean to you?]{.underline}
+    a.  [What does shared leadership mean to you?]
 
     b.  Shared leadership creates a sense of ownership and
         collaboration, rather than dependence on a single ringleader.
@@ -206,7 +206,7 @@ Virtual Event 4/21/2021
 
             1.  Use example task from group \-- [What do you do when
                 someone completes this task, and it's different than
-                what you would've done?]{.underline}
+                what you would've done?]
 
             2.  Acknowledge that some of these things will be done
                 differently than you might have done them and hold back
@@ -226,13 +226,13 @@ Virtual Event 4/21/2021
 **Resources / Handouts:**
 
 -   [[Building a Volunteer Leadership
-    System]{.underline}](https://docs.google.com/document/d/1bZVZM2a-g7Ri3CGPjhIdIokoBBKQsaRy9unM00OtJi0/edit?usp=sharing)
+    System]](https://docs.google.com/document/d/1bZVZM2a-g7Ri3CGPjhIdIokoBBKQsaRy9unM00OtJi0/edit?usp=sharing)
 
 -   [[Volunteer Engagement
-    Pyramid]{.underline}](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
+    Pyramid]](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
 
 -   [[5 Features of Effective Seattle Neighborhood
-    Groups]{.underline}](https://docs.google.com/document/d/1H8sez0xgWYoViUouHjsJXwHFhRZr8cNZ_irNsf7dvZM/edit?usp=sharing)
+    Groups]](https://docs.google.com/document/d/1H8sez0xgWYoViUouHjsJXwHFhRZr8cNZ_irNsf7dvZM/edit?usp=sharing)
 
 -   [[Running Effective
-    Meetings]{.underline}](https://docs.google.com/document/d/1o2L2uyikwMBDwzJkK2VhWAnInnqaUvhMT62Sgk-b2LA/edit?usp=sharing)
+    Meetings]](https://docs.google.com/document/d/1o2L2uyikwMBDwzJkK2VhWAnInnqaUvhMT62Sgk-b2LA/edit?usp=sharing)

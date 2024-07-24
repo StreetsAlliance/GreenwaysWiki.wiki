@@ -1,4 +1,4 @@
-**[Tips for Running Effective Meetings]{.underline}**
+**[Tips for Running Effective Meetings]**
 
 1.  **Logistics ---** Check in with the group periodically to see how
     logistics like location, timing, and setup are working for people
@@ -50,7 +50,7 @@
         to meetings that run overtime
 
     b.  ALWAYS start with names and/or a "check-in" question
-        ([[Ideas]{.underline}](https://docs.google.com/document/d/1osqNBZENTCZ7cOqmOQaiJToypkdkK1V6MhozixNxRdY/edit?usp=sharing)).
+        ([[Ideas]](https://docs.google.com/document/d/1osqNBZENTCZ7cOqmOQaiJToypkdkK1V6MhozixNxRdY/edit?usp=sharing)).
         This gives everyone at the table a moment to speak and helps
         people get to know each other.
 
