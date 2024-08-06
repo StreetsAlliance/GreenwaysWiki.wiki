@@ -18,7 +18,7 @@ good that we had a community workshop planned and could invite them to
 it.]{.mark}
 
 [Document that summarizes the [[questions we asked in both 2017 and
-2018]](https://docs.google.com/document/d/1Gqlj27nH29AGFwZiIyGtK-708WbDoNVY/edit?usp=share_link&ouid=102339973429370761017&rtpof=true&sd=true).]
+2018]](Pike_Pine_Safety_Outreach.md).]
 
 [Both times, we gathered people together and all went out in pairs or
 groups of three to talk with businesses on the same day.]{.mark}

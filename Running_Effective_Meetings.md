@@ -50,7 +50,7 @@
         to meetings that run overtime
 
     b.  ALWAYS start with names and/or a "check-in" question
-        ([[Ideas]](https://docs.google.com/document/d/1osqNBZENTCZ7cOqmOQaiJToypkdkK1V6MhozixNxRdY/edit?usp=sharing)).
+        ([[Ideas]](Icebreaker_Ideas.md)).
         This gives everyone at the table a moment to speak and helps
         people get to know each other.
 

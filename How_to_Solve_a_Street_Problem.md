@@ -36,12 +36,11 @@
     contacting city staff and elected officials. Focus your narrative on
     people and tell a story about why this is important, and to who.
 
-6.  **Continue pressure and build momentum**. You may need to [[apply
+6.  [ ] **Continue pressure and build momentum**. You may need to [[apply
     for]](https://seattle.gov/neighborhoods/programs-and-services/neighborhood-matching-fund),
     advocate for, or raise funding. If things are moving slowly,
     consider a temporary or pilot implementation that you can do as a
-    community (see: [[Tactical
-    Urbanism]](https://docs.google.com/document/d/1veWCwfgyRsaNnVNa38UkGJUuhSJCwLpvYH7JxTdMLIc/edit)).
+    community (see: [[Tactical Urbanism]](Tactical_Urbanism_Tips_and_Best_Practices.md)).
 
 7.  **Celebrate your success!** Take the time to thank the city
     employees, elected officials, and community members, even for minor

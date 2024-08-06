@@ -340,16 +340,16 @@ half hour of casual questions and conversation.
              those.
 
 [[Business Outreach Notes and
-Guidance]](https://docs.google.com/document/d/19Ju7_y9afteLc-qbLh30-tgccFsbqNdcTRFNKt0ocn8/edit?usp=drive_link)
+Guidance]](Business_Outreach_Notes_and_Guidance.md)
 
 [[Pike/Pine Bike Lanes Business Outreach
-Guide]](https://docs.google.com/document/d/1YWPnPyvyAsCHOE9Vxz-KgQ_EeXEZU15Pe9VoFaT1-hc/edit?usp=drive_link)
+Guide]](Pike_Pine_Bike_Lanes_Business_Outreach_Guide.md)
 
 [[SNG's Guide to External Relationship
-Building]](https://docs.google.com/document/d/1w5ggUuEDRVykUDKv3WrrwCtt5YGFn48-gMXNX5Apw9g/edit?usp=drive_link)
+Building]](SNG_U2019s_Guide_to_External_Relationship_Building.md)
 
 [[Advocacy 101:
-Notes]](https://docs.google.com/document/d/1dUUmNXySzz2O-AloBXZZ2EQlG1Hq-ftb2W7QUforzrw/edit#heading=h.5iwg4b39ilff)
+Notes -- 401]](https://docs_google.com/document/d/1dUUmNXySzz2O-AloBXZZ2EQlG1Hq-ftb2W7QUforzrw/edit#heading=h.5iwg4b39ilff)
 
 [[Volunteer Training
-Outline.docx]](https://docs.google.com/document/d/1yh7ZRoWaQNkxdjxd7QrCL89TV1mQXeSj/edit#heading=h.4f43v9cxmvv4)ARC
+Outline]](Volunteer_Training_Outline.md)ARC

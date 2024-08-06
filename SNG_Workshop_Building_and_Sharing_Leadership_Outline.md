@@ -23,10 +23,10 @@ Virtual Event 4/21/2021
     d.  Workshop agenda
 
         i.  [[Volunteer Engagement
-            Pyramid]](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
+            Pyramid]](Volunteer_Engagement_Pyramid_Ladder_current.md)
 
         ii. [[Building a Successful Volunteer Leadership
-            System]](https://docs.google.com/document/d/1bZVZM2a-g7Ri3CGPjhIdIokoBBKQsaRy9unM00OtJi0/edit?usp=sharing)
+            System]](Building_a_Successful_Volunteer_Leadership_System.md)
             \-- building a culture that encourages and builds leaders
             including:
 
@@ -49,7 +49,7 @@ Virtual Event 4/21/2021
     plays out in the day-to-day, month-to-month activities.
 
 3.  [**[Volunteer Engagement
-    Pyramid]**](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
+    Pyramid]**](Volunteer_Engagement_Pyramid_Ladder_current.md)
 
 4.  **Community** --- People come to SNG because of a project, but stay
     for the community \-- because it's a group of people whom they like
@@ -226,13 +226,13 @@ Virtual Event 4/21/2021
 **Resources / Handouts:**
 
 -   [[Building a Volunteer Leadership
-    System]](https://docs.google.com/document/d/1bZVZM2a-g7Ri3CGPjhIdIokoBBKQsaRy9unM00OtJi0/edit?usp=sharing)
+    System]](Building_a_Successful_Volunteer_Leadership_System.md)
 
 -   [[Volunteer Engagement
-    Pyramid]](https://docs.google.com/document/d/1VwxO5TABBJ8AKMWqhBmOLkPN_ZVIgiWiEg7d4sToOX8/edit?usp=sharing)
+    Pyramid]](Volunteer_Engagement_Pyramid_Ladder_current.md)
 
 -   [[5 Features of Effective Seattle Neighborhood
-    Groups]](https://docs.google.com/document/d/1H8sez0xgWYoViUouHjsJXwHFhRZr8cNZ_irNsf7dvZM/edit?usp=sharing)
+    Groups]](5_Features_of_Effective_Seattle_Neighborhood_Groups.md)
 
 -   [[Running Effective
-    Meetings]](https://docs.google.com/document/d/1o2L2uyikwMBDwzJkK2VhWAnInnqaUvhMT62Sgk-b2LA/edit?usp=sharing)
+    Meetings]](Running_Effective_Meetings.md)

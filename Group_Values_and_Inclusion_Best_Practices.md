@@ -42,11 +42,11 @@
     desired.
 
     -   Sample Operating Docs: [[Duwamish Valley Safe
-        Streets]](https://docs.google.com/document/d/11ZKPlkLAiioC-q83cpS5J9k45xZ0h3MfNaN939OeFF0/edit),
+        Streets -- 404]](https://docs_google.com/document/d/11ZKPlkLAiioC-q83cpS5J9k45xZ0h3MfNaN939OeFF0/edit),
         [[Greenwood-Phinney
-        Greenways]](https://docs.google.com/document/d/1zMGF1RGD6FM3Mvh91LDZPISsrMr2onc90gC6VVbDwek/edit),
+        Greenways]](Greenwood_Phinney_Greenways_Operating_Document.md),
         [[Rainier Valley Greenways-Safe
-        Streets]](https://docs.google.com/document/d/1B_IzOGINSlqCYbfg6H3WJzlFzB0LAGMW_u3yMolQCBU/edit)
+        Streets]](Adopted_Rainier_Valley_Greenways_Operating_Document.md)
 
 ###  
 

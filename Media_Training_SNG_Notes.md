@@ -89,7 +89,7 @@ Brie, Susan, Clara
             they run the piece
 
     f.  [[Roleplaying Handout: PARK(ing)
-        Day]](https://docs.google.com/document/d/1cMKxCGOKopmbNfJrjUIVhxnhQew7EJ3x-Cq3CBQs1Rw/edit?usp=sharing)
+        Day]](Media_Training_Roleplaying_Handout.md)
 
 6.  Tips and Techniques: After
 
@@ -124,4 +124,4 @@ Brie, Susan, Clara
                 tabling events
 
         ii. [[Creating a Comms Plan
-            Handout]](https://drive.google.com/file/d/0BwqZstj1VpNyVmZSdnEzQWE2SVpEaEJqT2t3c2FLWlcwMFRZ/view?usp=sharing)
+            Handout -- 401]](https://drive_google.com/file/d/0BwqZstj1VpNyVmZSdnEzQWE2SVpEaEJqT2t3c2FLWlcwMFRZ/view?usp=sharing)

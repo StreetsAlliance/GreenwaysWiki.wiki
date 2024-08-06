@@ -33,7 +33,7 @@ that you find useful. \*\*
 **Tips for Virtual Meetings:**
 
 -   [[SNG's Zoom Conference Call
-    How-To]](https://docs.google.com/document/d/13qCyUMMdYMHKtMvHcZ6JcfTmCvTZf45oT_o8eKS-KLs/edit?usp=sharing)
+    How-To -- 401]](https://docs_google.com/document/d/13qCyUMMdYMHKtMvHcZ6JcfTmCvTZf45oT_o8eKS-KLs/edit?usp=sharing)
 
 -   Other options include Skype, Google Hangouts, Facebook Messenger
 
@@ -55,12 +55,12 @@ that you find useful. \*\*
 
 -   [[People's Climate Strike's Climate Justice Actions and
     Mobilizations During
-    Pandemic]](https://docs.google.com/document/d/1C6c0Rz8b4c-NW2gIP23xtL-JiSWUKtnqJt7jj9zhXOg/edit?ts=5e690178)
+    Pandemic]](Action_Planning_for_COVID_Safety.md)
 
 **Actions specifically with regard the pandemic**
 
 -   [[Crowdsourced King County COVID Volunteer
-    Opportunities]](https://docs.google.com/spreadsheets/d/1n2LiCMgIdOXeGHZ6seckFPNxg_Uh_TdLkTI3m1m9lYI/edit?fbclid=IwAR1pGJfHRiFKR9exleKfpkvMkNKYnyIt-tngCA5pQU-qDfJwz8i6dwkR73E#gid=0)
+    Opportunities -- 401]](https://docs_google.com/spreadsheets/d/1n2LiCMgIdOXeGHZ6seckFPNxg_Uh_TdLkTI3m1m9lYI/edit?fbclid=IwAR1pGJfHRiFKR9exleKfpkvMkNKYnyIt-tngCA5pQU-qDfJwz8i6dwkR73E#gid=0)
 
 -   West Seattle Opportunities:
     [[https://westseattlecovid.recovers.org/]](https://westseattlecovid.recovers.org/)
@@ -141,10 +141,10 @@ and the King County website here:
 **Movement-Specific Learning:**
 
 -   [[SNG's Racial Equity Resource
-    List]](https://docs.google.com/document/d/1pUIsTL3aoaukDCTwX5nqRwRKQmUtWGNuEPh_fvnc5rA/edit)
+    List]](SNGs_Racial_Equity_Resources.md)
 
 -   [**[[Information Resources from Walk/Bike
-    Organizations]]**](https://docs.google.com/document/d/12Eh7rfYEeoSj4J9oYQAre_PuNUaUh-S2PWhxUUyeqHA/edit?usp=sharing)
+    Organizations -- 404]]**](https://docs_google.com/document/d/12Eh7rfYEeoSj4J9oYQAre_PuNUaUh-S2PWhxUUyeqHA/edit?usp=sharing)
 
 -   [[Cycling in Washington State via
     Historylink]](https://www.historylink.org/File/20810)
