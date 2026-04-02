@@ -19,4 +19,6 @@ Welcome to the Seattle Streets Alliance wiki!
 
 ## Tools
 
-* [Discord Feed Bot](https://github.com/JasonWeill/discord-feed-bot)
+### [Discord Feed Bot](https://github.com/JasonWeill/discord-feed-bot)
+
+Bot that loads articles from an RSS feed and posts them to a specific channel in discord. Currently running on a raspberry pi in a volunteers house
