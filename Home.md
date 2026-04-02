@@ -3,19 +3,19 @@ Welcome to the Seattle Streets Alliance wiki!
 
 ## Neighborhood Groups
 
-Ballard Fremont Greenstreets
-Beacon Hill Safe Streets
-Central Seattle Streets for All
-Downtown Seattle Greenways
-Duwamish Valley Safe Streets
-First Hill Improvement Association
-Green Lake Wallingford Safe Streets
-Lake City Streets Alliance
-Northeast Safe Streets
-Northwest Greenways
-Queen Anne Streets Alliance
-Rainier Valley Safe Streets
-West Seattle Bike Connections
+* Ballard Fremont Greenstreets
+* Beacon Hill Safe Streets
+* Central Seattle Streets for All
+* Downtown Seattle Greenways
+* Duwamish Valley Safe Streets
+* First Hill Improvement Association
+* Green Lake Wallingford Safe Streets
+* Lake City Streets Alliance
+* Northeast Safe Streets
+* Northwest Greenways
+* Queen Anne Streets Alliance
+* Rainier Valley Safe Streets
+* West Seattle Bike Connections
 
 ## Tools
 
